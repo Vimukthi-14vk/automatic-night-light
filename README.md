@@ -22,8 +22,8 @@ The project also uses hysteresis to prevent the LED from switching rapidly when 
 - [x] Light detection tested
 - [x] Automatic LED control implemented
 - [x] Hysteresis implemented
-- [ ] Physical circuit construction
-- [ ] Final project documentation
+- [x] Physical circuit construction
+- [x] Final project documentation
 
 ## Technologies
 
